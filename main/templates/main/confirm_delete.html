@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+
+{% block main %}
+<p><b>{{ news.name }} siz rostdan shu yangilkni o'chirasizmi</b></p>
+<form method="post">
+
+    {% csrf_token %}
+    <button type="submit" class="btn btn-danger"> HA  </button>
+
+
+
+</form>
+<a href="{% url 'detail' news.id%}" class="btn btn-success"> ortga </a>
+
+
+{% endblock main %}

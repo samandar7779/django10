@@ -1,0 +1,14 @@
+    {% extends 'base.html' %}
+
+
+{% block main %}
+<form method="post" enctype="multipart/form-data">
+    {%csrf_token%}
+    {{form.as_p}}
+
+    <input type="text">
+    <button class="btn btn-primary">Save</button>
+
+
+</form>
+{% endblock main %}
